@@ -38,4 +38,4 @@ MyBlog is a web-based blogging application developed using Django. It allows use
 - Improve UI design
 
 ## Author
-Your Name
+Manasa.K
